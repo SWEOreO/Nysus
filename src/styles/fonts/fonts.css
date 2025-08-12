@@ -1,0 +1,454 @@
+@font-face {
+    font-family: 'Martian Mono Condensed';
+    src: url('MartianMono_Condensed-ExtraLight.ttf') format('truetype');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono Condensed';
+    src: url('MartianMono_Condensed-Thin.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono Condensed';
+    src: url('MartianMono_Condensed-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono Condensed';
+    src: url('MartianMono_Condensed-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono Condensed';
+    src: url('MartianMono_Condensed-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono SemiExpanded';
+    src: url('MartianMono_SemiExpanded-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono Condensed';
+    src: url('MartianMono_Condensed-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono SemiCondensed';
+    src: url('MartianMono_SemiCondensed-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono Condensed';
+    src: url('MartianMono_Condensed-ExtraBold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono SemiCondensed';
+    src: url('MartianMono_SemiCondensed-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono Condensed';
+    src: url('MartianMono_Condensed-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono SemiCondensed';
+    src: url('MartianMono_SemiCondensed-ExtraLight.ttf') format('truetype');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono SemiCondensed';
+    src: url('MartianMono_SemiCondensed-ExtraBold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono SemiExpanded';
+    src: url('MartianMono_SemiExpanded-ExtraLight.ttf') format('truetype');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono SemiCondensed';
+    src: url('MartianMono_SemiCondensed-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono SemiExpanded';
+    src: url('MartianMono_SemiExpanded-ExtraBold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono SemiCondensed';
+    src: url('MartianMono_SemiCondensed-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono SemiExpanded';
+    src: url('MartianMono_SemiExpanded-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono SemiExpanded';
+    src: url('MartianMono_SemiExpanded-Thin.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono SemiCondensed';
+    src: url('MartianMono_SemiCondensed-Thin.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono SemiExpanded';
+    src: url('MartianMono_SemiExpanded-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono SemiCondensed';
+    src: url('MartianMono_SemiCondensed-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono';
+    src: url('MartianMono-ExtraLight.ttf') format('truetype');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono SemiExpanded';
+    src: url('MartianMono_SemiExpanded-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono SemiExpanded';
+    src: url('MartianMono_SemiExpanded-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono SemiExpanded';
+    src: url('MartianMono_SemiExpanded-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono';
+    src: url('MartianMono-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono';
+    src: url('MartianMono-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+@font-face {
+    font-family: 'Martian Mono';
+    src: url('MartianMono-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono';
+    src: url('MartianMono-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Martian Mono';
+    src: url('MartianMono-ExtraBold.ttf') format('truetype');
+    font-weight: bold;
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+
+@font-face {
+    font-family: 'Focus Grotesk';
+    src: url('FocusGrotesk-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+
+@font-face {
+    font-family: 'Focus Grotesk';
+    src: url('FocusGrotesk-Bold.woff2') format('woff2');
+    
+    font-weight: 800;
+    font-style: bold;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Focus Grotesk';
+    src: url('FocusGrotesk-Heavy.woff2') format('woff2');
+    
+    font-weight: 900;
+    font-style: bold;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Focus Grotesk';
+    src: url('FocusGrotesk-Light.woff2') format('woff2');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+@font-face {
+    font-family: 'Focus Grotesk';
+    src: url('FocusGrotesk-Thin.woff2') format('woff2');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Normal';
+    src: url('Normal-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+@font-face {
+    font-family: 'Normal';
+    src: url('Normal-Light.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Normal';
+    src: url('Normal-Bold.woff2') format('woff2');
+    font-weight: 600;
+    font-style: bold;
+    font-display: swap;
+}
+
+
+@font-face {
+    font-family: 'Normal';
+    src: url('Normal-ExtraBold.woff2') format('woff2');
+    font-weight: 800;
+    font-style: bold;
+    font-display: swap;
+}
+
+
+@font-face {
+    font-family: 'Mosvita';
+    src: url('Mosvita-Black.woff2') format('woff2');
+    font-weight: 900;
+    font-style: bold;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Mosvita';
+    src: url('Mosvita-ExtraBold.woff2') format('woff2');
+    font-weight: 800;
+    font-style: bold;
+    font-display: swap;
+}
+
+
+@font-face {
+    font-family: 'Mosvita';
+    src: url('Mosvita-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: bold;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Mosvita';
+    src: url('Mosvita-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Mosvita';
+    src: url('Mosvita-Light.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Mosvita';
+    src: url('Mosvita-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Mosvita';
+    src: url('Mosvita-SemiBold.woff2') format('woff2');
+    font-weight: 600;
+    font-style: bold;
+    font-display: swap;
+}
+
+
+@font-face {
+    font-family: 'Franie';
+    src: url('Franie-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Franie';
+    src: url('Franie-SemiLight.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Franie';
+    src: url('Franie-Bold.woff2') format('woff2');
+    font-weight: bold;
+    font-style: bold;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Franie';
+    src: url('Franie-ExtraBold.woff2') format('woff2');
+    font-weight: 800;
+    font-style: bold;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Franie';
+    src: url('Franie-Black.woff2') format('woff2');
+    font-weight: 900;
+    font-style: bold;
+    font-display: swap;
+}
+
+
+@font-face {
+    font-family: 'Franie';
+    src: url('Franie-ExtraLight.woff2') format('woff2');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Franie';
+    src: url('Franie-Hair.woff2') format('woff2');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}   
+
+@font-face {
+    font-family: 'Franie';
+    src: url('Franie-SemiBold.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}

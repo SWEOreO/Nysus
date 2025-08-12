@@ -1,0 +1,1 @@
+ALTER TABLE public.chats ADD COLUMN user_ids uuid[] NOT NULL DEFAULT '{}';

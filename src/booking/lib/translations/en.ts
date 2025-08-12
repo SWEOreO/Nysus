@@ -1,0 +1,92 @@
+
+export const en = {
+  // Navbar
+  search: "Search artists, events...",
+  
+  // Sidebar
+  dashboard: "Dashboard",
+  artistDiscovery: "Artist Discovery",
+  bookingRequests: "Booking Requests",
+  marketForecast: "Market Forecast",
+  epkLibrary: "EPK Library",
+  contracts: "Contracts",
+  performance: "Performance",
+  wallet: "Wallet",
+  profile: "Profile",
+  settings: "Settings",
+  quickAccess: "QUICK ACCESS",
+  
+  // Dashboard
+  welcome: "Welcome to DIO",
+  bookingIntelligence: "Your Booking Intelligence Platform",
+  createBookingRequest: "Create Booking Request",
+  generateContract: "Generate Contract with AI Assistant",
+  activeBookingWindows: "Active Booking Windows",
+  pendingRequests: "Pending Requests",
+  avgConfidenceScore: "Avg. Confidence Score",
+  artistsAvailable: "Artists Available",
+  
+  // EPK Library
+  createNewEPK: "Create New EPK",
+  searchByArtist: "Search by artist or genre...",
+  allEPKs: "All EPKs",
+  fullEPKs: "Full EPKs",
+  pressKits: "Press Kits",
+  tourEPKs: "Tour EPKs",
+  noEPKsFound: "No EPKs found",
+  noEPKsFoundDesc: "We couldn't find any EPKs matching your search criteria. Try adjusting your filters or create a new EPK.",
+  genre: "Genre",
+  type: "Type",
+  lastUpdated: "Last Updated",
+  viewEPK: "View EPK",
+  download: "Download",
+  
+  // Artist Discovery
+  artistDiscoveryTitle: "Artist Discovery",
+  artistDiscoveryDesc: "Find the perfect talent for your next event based on audience demand and market trends",
+  
+  // Performance Page
+  performanceMetrics: "Performance Metrics",
+  analyzeEventPerformance: "Analyze event performance across venues, revenue, and audience engagement",
+  overview: "Overview",
+  revenue: "Revenue",
+  attendance: "Attendance",
+  engagement: "Engagement",
+  
+  // EPK Builder
+  epkBuilderTitle: "Create Electronic Press Kit",
+  epkBuilderDesc: "Create a comprehensive press kit for your artist or event",
+  basicInfo: "Basic Info",
+  media: "Media",
+  details: "Details",
+  artistName: "Artist Name",
+  artistNamePlaceholder: "Enter artist or band name",
+  genrePlaceholder: "Select primary genre",
+  bio: "Bio",
+  bioPlaceholder: "Enter artist biography...",
+  contactInfo: "Contact Info",
+  contactInfoPlaceholder: "Management team or agent contact details",
+  coverPhoto: "Cover Photo",
+  coverPhotoDesc: "Upload a high-quality artist photo (Recommended: 1600x900px)",
+  uploadCoverPhoto: "Upload Cover Photo",
+  mediaGallery: "Media Gallery",
+  mediaGalleryDesc: "Upload photos and videos",
+  uploadMedia: "Upload Media",
+  streamingLinks: "Streaming Links",
+  streamingLinksDesc: "Add links to Spotify, Apple Music, etc.",
+  spotifyURL: "Spotify URL",
+  appleMusicURL: "Apple Music URL",
+  socialMedia: "Social Media",
+  socialMediaDesc: "Add social media accounts",
+  instagramHandle: "Instagram Handle",
+  xHandle: "X (Twitter) Handle",
+  pastPerformances: "Past Performances",
+  pastPerformancesDesc: "List impressive past performances",
+  pastPerformancesPlaceholder: "Concerts, festivals, or notable appearances",
+  technicalRequirements: "Technical Requirements",
+  technicalRequirementsPlaceholder: "Stage setup, audio requirements, etc.",
+  pressQuotes: "Press Quotes",
+  pressQuotesPlaceholder: "Media reviews and praise",
+  createEPK: "Create EPK",
+  cancel: "Cancel"
+};

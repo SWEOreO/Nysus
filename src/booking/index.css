@@ -1,0 +1,193 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Light mode colors */
+    --background: 0 0% 98%;
+    --foreground: 240 10% 3.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+
+    --primary: 252 87% 71%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+
+    --accent: 252 87% 71%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 252 87% 71%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 240 10% 3.9%;
+    --sidebar-primary: 252 87% 71%;
+    --sidebar-primary-foreground: 210 40% 98%;
+    --sidebar-accent: 240 5% 96%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 240 5.9% 90%;
+    --sidebar-ring: 252 87% 71%;
+  }
+
+  .dark {
+    --background: 240 25% 8%;
+    --foreground: 210 40% 98%;
+
+    --card: 240 20% 12%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 240 20% 10%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 252 87% 71%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 240 17% 16%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 240 15% 15%;
+    --muted-foreground: 220 10% 70%;
+
+    --accent: 252 87% 71%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 240 15% 20%;
+    --input: 240 15% 15%;
+    --ring: 252 87% 71%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 240 25% 6%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 252 87% 71%;
+    --sidebar-primary-foreground: 210 40% 98%;
+    --sidebar-accent: 240 15% 12%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 240 15% 15%;
+    --sidebar-ring: 252 87% 71%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  
+  @keyframes gradient-animation {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-card/80 backdrop-blur-md border border-border/20 shadow-xl;
+  }
+  
+  .glass-dialog {
+    @apply bg-card/95 backdrop-blur-lg border border-white/10 shadow-2xl;
+  }
+  
+  .glassmorphism {
+    @apply bg-secondary/40 backdrop-blur-md border border-white/10;
+  }
+  
+  .metric-label {
+    @apply text-sm font-medium text-muted-foreground;
+  }
+  
+  .metric-value {
+    @apply text-2xl font-semibold;
+  }
+  
+  .page-header {
+    @apply text-3xl font-bold tracking-tight;
+  }
+  
+  .section-header {
+    @apply text-xl font-semibold tracking-tight;
+  }
+  
+  .gradient-text {
+    @apply bg-gradient-to-r from-primary to-dio-highlight bg-clip-text text-transparent animate-pulse-light;
+  }
+  
+  .gradient-border {
+    @apply relative before:absolute before:inset-0 before:p-[1px] before:rounded-lg before:bg-gradient-to-r before:from-primary/70 before:to-dio-highlight/70 before:-z-10;
+  }
+  
+  .hover-scale {
+    @apply transition-transform duration-300 hover:scale-[1.01] ease-out;
+  }
+  
+  .stagger-animate-1 {
+    animation-delay: 100ms;
+  }
+  
+  .stagger-animate-2 {
+    animation-delay: 200ms;
+  }
+  
+  .stagger-animate-3 {
+    animation-delay: 300ms;
+  }
+  
+  .stagger-animate-4 {
+    animation-delay: 400ms;
+  }
+  
+  .stagger-animate-5 {
+    animation-delay: 500ms;
+  }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--secondary));
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted));
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--primary));
+}

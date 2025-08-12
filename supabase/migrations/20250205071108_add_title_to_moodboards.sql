@@ -1,0 +1,1 @@
+alter table moodboards add column title text;

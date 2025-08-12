@@ -1,0 +1,1 @@
+alter table tasks add column assignee uuid references auth.users(id);

@@ -1,0 +1,142 @@
+Here’ss 
+
+Below is a comprehensive contract template for booking an A-list artist. This template is designed to address the essential elements of such a high-profile engagement, including the parties involved, performance details, compensation, technical requirements, cancellation policies, liability, and legal protections. It is a general framework that should be customized to fit the specific needs of the artist and promoter and reviewed by legal counsel to ensure compliance with applicable laws and regulations.
+
+-----
+
+# **A-List Artist Booking Agreement**
+
+This A-List Artist Booking Agreement (“Agreement”) is made and entered into as of **[Date]**, by and between:
+
+**Artist:**  
+**[Artist’s Legal Name]**  
+**[Artist’s Address]**  
+**[Artist’s Contact Information]**  
+(“Artist”)
+
+**Promoter:**  
+**[Promoter’s Legal Name]**  
+**[Promoter’s Address]**  
+**[Promoter’s Contact Information]**  
+(“Promoter”)
+
+-----
+
+## **Recitals**
+
+Whereas, Artist is a renowned performer in the entertainment industry, recognized as an A-list artist;  
+Whereas, Promoter desires to engage Artist to perform at a specific event or series of events;  
+Whereas, Artist agrees to perform at the event(s) subject to the terms and conditions set forth in this Agreement;
+
+Now, therefore, in consideration of the mutual promises and covenants contained herein, the parties agree as follows:
+
+-----
+
+## **1. Engagement**
+
+1.1 Promoter hereby engages Artist to perform at the following event(s):
+
+- **Event Name:** [Event Name]
+- **Date(s):** [Date(s)]
+- **Time(s):** [Time(s)]
+- **Location(s):** [Venue Name and Address]
+
+1.2 Artist agrees to perform at the event(s) for the duration specified in Section 2.
+
+-----
+
+## **2. Performance Details**
+
+2.1 Artist shall perform for a minimum of **[Duration]** minutes/hours at each event.  
+2.2 Artist shall provide a high-quality performance consistent with their reputation as an A-list artist.  
+2.3 Promoter shall provide all necessary equipment, staging, and technical support as specified in the Rider attached hereto as **Exhibit A**.
+
+-----
+
+## **3. Compensation**
+
+3.1 Promoter shall pay Artist a total fee of **[Total Fee]** for the performance(s).  
+3.2 Payment shall be made as follows:
+
+- **Deposit:** **[Deposit Amount]** due upon signing of this Agreement.
+- **Balance:** **[Balance Amount]** due within **[Number]** days following the completion of the performance(s).  
+  3.3 Promoter shall be responsible for all travel, accommodation, and other expenses as specified in the Rider.
+
+-----
+
+## **4. Rider**
+
+4.1 The Rider attached as **Exhibit A** is an integral part of this Agreement and outlines the specific technical, hospitality, and other requirements for Artist’s performance.  
+4.2 Promoter agrees to fulfill all requirements set forth in the Rider.
+
+-----
+
+## **5. Cancellation**
+
+5.1 If Artist is unable to perform due to illness, injury, or other unforeseen circumstances, Promoter shall be entitled to **[Reschedule the event / Receive a full refund / Other terms]**.  
+5.2 If Promoter cancels the event for any reason, Artist shall be entitled to **[Keep the deposit / Receive full payment / Other terms]**.
+
+-----
+
+## **6. Liability and Insurance**
+
+6.1 Promoter shall maintain adequate insurance coverage for the event, including but not limited to general liability and event cancellation insurance.  
+6.2 Artist shall not be liable for any damages or injuries occurring at the event, except those directly caused by Artist’s negligence.
+
+-----
+
+## **7. Merchandising**
+
+7.1 **[Terms regarding merchandising rights and profit sharing, if applicable.]**
+
+-----
+
+## **8. Publicity and Promotion**
+
+8.1 Promoter shall have the right to use Artist’s name, likeness, and biographical information for the purpose of promoting the event.  
+8.2 All promotional materials shall be subject to Artist’s prior approval.
+
+-----
+
+## **9. Governing Law and Dispute Resolution**
+
+9.1 This Agreement shall be governed by and construed in accordance with the laws of **[State/Country]**.  
+9.2 Any disputes arising under this Agreement shall be resolved through **[Mediation / Arbitration / Litigation]** in **[Jurisdiction]**.
+
+-----
+
+## **10. Entire Agreement**
+
+10.1 This Agreement constitutes the entire understanding between the parties and supersedes all prior agreements, whether written or oral.
+
+-----
+
+## **11. Signatures**
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first above written.
+
+**Artist:**  
+**[Signature]**  
+**[Printed Name]**  
+**[Date]**
+
+**Promoter:**  
+**[Signature]**  
+**[Printed Name]**  
+**[Date]**
+
+-----
+
+### **Exhibit A: Rider**
+
+**[This section should include the artist’s specific technical, hospitality, and other requirements. Examples include sound and lighting specifications, dressing room amenities, food and beverage preferences, security arrangements, transportation, and accommodation for the artist and their entourage.]**
+
+-----
+
+### **Notes**
+
+- **Customization:** This template is a starting point and must be tailored to the specific event, artist, and promoter. Details such as the event name, dates, compensation amounts, payment schedules, and rider specifics should be filled in accordingly.
+- **Legal Review:** Before finalizing, both parties should have the contract reviewed by legal counsel to ensure it complies with local laws and addresses any unique circumstances.
+- **Additional Clauses:** Depending on the situation, you may need to add clauses for force majeure, intellectual property rights, confidentiality, or other considerations relevant to the artist or event.
+
+This template provides a clear, comprehensive framework for booking an A-list artist, balancing the needs of both the artist and the promoter while ensuring legal clarity and protection.

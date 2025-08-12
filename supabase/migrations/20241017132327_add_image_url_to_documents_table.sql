@@ -1,0 +1,1 @@
+alter table event_plan_documents add column img_url text;
